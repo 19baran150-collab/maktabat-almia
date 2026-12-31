@@ -1,0 +1,10 @@
+{
+  "name": "مكتبة المئة",
+  "short_name": "مكتبة المئة",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8f6fa",
+  "theme_color": "#63368b",
+  "lang": "ar",
+  "dir": "rtl"
+}
